@@ -1,4 +1,4 @@
-# Civic Navigator
+# Civic Navigator Skill for people
 
 A [Claude skill](https://docs.claude.com) that helps ordinary people find and understand government schemes, benefits and scholarships, **without guessing**.
 
